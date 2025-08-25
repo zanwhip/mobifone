@@ -3,7 +3,7 @@ import axios from 'axios';
 const instance = axios.create({
   baseURL: process.env.REACT_APP_API_URL || 'http://localhost:5000', // Fallback local, env for deploy
 });
-
+// ý là trước chừ code là dùng localhost còn deploy lên mới thêm cái env nên chưa c\
 instance.interceptors.request.use((config) => {
   const token = localStorage.getItem('token');
   if (token) {
